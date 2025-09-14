@@ -1,0 +1,62 @@
+[
+  {
+    "filename": "real_interview.mp4",
+    "label": "real",
+    "duration": 120,
+    "description": "genuine job interview video call"
+  },
+  {
+    "filename": "real_presentation.mp4",
+    "label": "real",
+    "duration": 300,
+    "description": "authentic business presentation recording"
+  },
+  {
+    "filename": "real_family_call.mp4",
+    "label": "real",
+    "duration": 180,
+    "description": "genuine family video call"
+  },
+  {
+    "filename": "real_news_report.mp4",
+    "label": "real",
+    "duration": 90,
+    "description": "authentic news reporter footage"
+  },
+  {
+    "filename": "real_tutorial.mp4",
+    "label": "real",
+    "duration": 240,
+    "description": "genuine educational tutorial video"
+  },
+  {
+    "filename": "fake_ceo_announcement.mp4",
+    "label": "deepfake",
+    "duration": 60,
+    "description": "deepfake CEO making false company announcement"
+  },
+  {
+    "filename": "fake_politician_speech.mp4",
+    "label": "deepfake",
+    "duration": 180,
+    "description": "deepfake politician giving fabricated speech"
+  },
+  {
+    "filename": "fake_celebrity_endorsement.mp4",
+    "label": "deepfake",
+    "duration": 45,
+    "description": "deepfake celebrity endorsing fake product"
+  },
+  {
+    "filename": "fake_government_official.mp4",
+    "label": "deepfake",
+    "duration": 90,
+    "description": "deepfake government official making false statement"
+  },
+  {
+    "filename": "fake_expert_testimony.mp4",
+    "label": "deepfake",
+    "duration": 120,
+    "description": "deepfake expert giving false testimony"
+  }
+]

@@ -1,0 +1,7 @@
+Video Deepfake Detection Model
+==============================
+Model: Random Forest Classifier
+Features: Blink Rate + Lip-Sync Analysis
+Classes: deepfake, real
+Detection Methods: Eye tracking, Mouth movement
+Training completed successfully

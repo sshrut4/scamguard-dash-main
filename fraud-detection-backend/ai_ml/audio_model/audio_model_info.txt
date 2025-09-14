@@ -1,0 +1,7 @@
+Audio Fraud Detection Model
+==========================
+Model: Random Forest Classifier
+Features: Audio MFCC + Speech Analysis
+Classes: fraudulent, safe
+Fraud Keywords: 29
+Training completed successfully

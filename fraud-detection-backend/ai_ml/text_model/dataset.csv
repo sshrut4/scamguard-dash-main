@@ -1,0 +1,398 @@
+text,label
+"Congratulations! You've won $50,000! Click this link immediately to claim your prize before it expires!",fraudulent
+"URGENT: Your bank account has been compromised. Call this number now: 555-0123 to secure your funds.",fraudulent
+"You have been selected for a special government grant of $10,000. No repayment required!",fraudulent
+"FINAL NOTICE: Your computer has been infected with malware. Download our security software now!",fraudulent
+"Your Amazon order #12345 has been shipped and will arrive tomorrow.",safe
+"Meeting reminder: Team standup at 10 AM in conference room B.",safe
+"Your prescription is ready for pickup at CVS Pharmacy on Main Street.",safe
+"Happy birthday! Hope you have a wonderful day celebrating.",safe
+"Your credit card ending in 4567 was used for a $500 purchase. If this wasn't you, call us.",suspicious
+"Verify your identity by clicking this link within 24 hours or your account will be suspended.",suspicious
+"Your package delivery failed. Click here to reschedule: bit.ly/package123",suspicious
+"You have 1 new voicemail. Listen now by calling 555-SCAM.",suspicious
+"IRS NOTICE: You owe $2,500 in back taxes. Pay immediately to avoid arrest.",fraudulent
+"Your Netflix subscription has expired. Update payment info to continue service.",suspicious
+"BREAKING: Local weather alert - severe thunderstorm warning until 8 PM.",safe
+"Your Uber ride with driver John will arrive in 3 minutes.",safe
+"Reminder: Doctor appointment tomorrow at 2 PM with Dr. Smith.",safe
+"Your flight AA1234 is delayed by 30 minutes. New departure time: 3:30 PM.",safe
+"WINNER! You're our 1 millionth visitor! Claim your iPhone 15 now!",fraudulent
+"Your social security number has been suspended due to suspicious activity.",fraudulent
+"Free vacation to Hawaii! Just pay $99 processing fee to claim your trip.",fraudulent
+"Your computer warranty is about to expire. Renew now for $299.",fraudulent
+"Thank you for your purchase at Target. Your receipt is attached.",safe
+"Your library books are due back on Friday. Renew online to avoid fees.",safe
+"Dinner tonight at 7 PM? Let me know if you can make it.",safe
+"Your gym membership payment of $29.99 was processed successfully.",safe
+"ALERT: Suspicious login detected from Russia. Secure your account now!",suspicious
+"Your PayPal account has been limited. Verify your information immediately.",suspicious
+"Package delivery attempt failed. Reschedule at: suspicious-link.com",suspicious
+"Your Microsoft Office license expires today. Renew to avoid data loss.",suspicious
+"POLICE WARRANT: You have an outstanding warrant. Call immediately or face arrest.",fraudulent
+"Your cryptocurrency wallet has been hacked! Secure it now with our service.",fraudulent
+"Congratulations! You qualify for a $5,000 personal loan with no credit check.",fraudulent
+"URGENT: Your electricity will be disconnected in 2 hours unless you pay now.",fraudulent
+"Your coffee is ready for pickup at Starbucks on 5th Avenue.",safe
+"Class cancelled today due to professor illness. Check email for updates.",safe
+"Your car insurance payment is due on the 15th. Set up autopay online.",safe
+"Movie night Friday? The new Marvel film is playing at 8 PM.",safe
+"Your bank statement is now available online. Login to view details.",suspicious
+"Verify your email address by clicking here within 1 hour.",suspicious
+"Your Apple ID was used to sign in from a new device in China.",suspicious
+"Update your password immediately. Your account may be compromised.",suspicious
+"LOTTERY WINNER! You've won €500,000 in the European lottery!",fraudulent
+"Your student loan debt can be forgiven! Call now for instant approval.",fraudulent
+"FINAL WARNING: Your internet service will be terminated for illegal downloads.",fraudulent
+"Your Medicare benefits are about to expire. Call to renew immediately.",fraudulent
+"Your pizza order #789 is out for delivery. Estimated arrival: 25 minutes.",safe
+"Reminder: Parent-teacher conference Thursday at 4 PM.",safe
+"Your subscription to Spotify Premium has been renewed for $9.99.",safe
+"Weather update: Snow expected tonight. Drive safely!",safe
+"Your credit score has dropped 50 points. Check your report now.",suspicious
+"Suspicious activity detected on your Amazon account. Verify purchases.",suspicious
+"Your email storage is 95% full. Upgrade now to avoid losing emails.",suspicious
+"Two-factor authentication code: 847291. Do not share this code.",suspicious
+"INHERITANCE ALERT: You've inherited $2.5 million from a distant relative!",fraudulent
+"Your computer is running slow. Download our optimizer for $49.99.",fraudulent
+"GOVERNMENT REFUND: You're eligible for a $1,200 tax refund!",fraudulent
+"Your antivirus subscription expired. Renew now or risk virus infection.",fraudulent
+"Your dentist appointment is confirmed for Monday at 9 AM.",safe
+"Happy anniversary! It's been 5 years since we first met.",safe
+"Your electric bill for March is $127.45. Due date: April 15th.",safe
+"Congratulations on your promotion! Well deserved achievement.",safe
+"Your Instagram account will be deleted unless you verify within 24 hours.",suspicious
+"Your Facebook account has been reported. Confirm your identity now.",suspicious
+"Your Zoom meeting starts in 15 minutes. Join using meeting ID 123-456-789.",safe
+"Your package from eBay has been delivered to your front door.",safe
+"CRYPTO ALERT: Bitcoin is crashing! Sell now to minimize losses!",fraudulent
+"Your investment portfolio gained 15% this month. View detailed report.",safe
+"EMERGENCY: Your child has been in an accident. Send money for medical bills.",fraudulent
+"Your prescription insurance claim was approved for $45.67.",safe
+"VIRUS DETECTED: Your phone has 23 viruses! Install our cleaner app now.",fraudulent
+"Your morning alarm is set for 7:00 AM tomorrow.",safe
+"FINAL NOTICE: Your car warranty expires today. Extend now for $199.",fraudulent
+"Your grocery pickup order is ready at Walmart. Pickup spot #5.",safe
+"Your credit card has been charged $1,500 for a luxury watch purchase.",suspicious
+"Your phone bill for this month is $67.89. Autopay scheduled for the 20th.",safe
+"BREAKING: Your area has been selected for free solar panel installation!",fraudulent
+"Your workout class is cancelled today due to instructor illness.",safe
+"Your passport application has been approved. Pickup available next week.",safe
+"URGENT: Your social media account has been hacked! Change password now.",suspicious
+"Your tax refund of $3,456 is ready. Click here to deposit directly.",fraudulent
+"Your morning coffee order is ready for pickup at the usual time.",safe
+"WINNER: You've been selected for a free cruise to the Caribbean!",fraudulent
+"Your flight check-in is now available. Check in up to 24 hours early.",safe
+"Your subscription to The New York Times has been renewed automatically.",safe
+"ALERT: Your identity has been stolen! Protect yourself with our service.",fraudulent
+"Your book reservation is available for pickup at the library.",safe
+"Your car's oil change is due in 500 miles. Schedule service online.",safe
+"GOVERNMENT NOTICE: New stimulus check available. Claim yours now!",fraudulent
+"Your morning run route has been updated in your fitness app.",safe
+"Your pet's vaccination appointment is scheduled for next Tuesday.",safe
+"URGENT: Your email account will be closed unless you verify today.",suspicious
+"Your concert tickets have been delivered digitally to your email.",safe
+"Your home security system detected motion while you were away.",suspicious
+"LOTTERY SCAM: You've won $10 million! Pay $500 processing fee to claim.",fraudulent
+"Your morning weather forecast: Sunny with a high of 75°F.",safe
+"Your subscription to Netflix will renew automatically on the 1st.",safe
+"PHISHING ALERT: Your bank needs you to verify your account information.",fraudulent
+"Your grocery delivery will arrive between 2-4 PM today.",safe
+"Your car insurance claim has been approved for $2,500 in repairs.",safe
+"FAKE CHARITY: Donate now to help hurricane victims (keeps 90% of donations).",fraudulent
+"Your morning commute has light traffic. Estimated travel time: 25 minutes.",safe
+"Your doctor's office called to confirm your appointment tomorrow.",safe
+"TECH SUPPORT SCAM: Your computer has errors. Pay $200 for remote fix.",fraudulent
+"Your lunch reservation at the Italian restaurant is confirmed for 1 PM.",safe
+"Your utility bill is higher than usual this month due to cold weather.",safe
+"ROMANCE SCAM: I love you and need $1,000 for emergency travel expenses.",fraudulent
+"Your morning yoga class has been moved to the larger studio.",safe
+"Your credit card payment of $150 has been processed successfully.",safe
+"EMPLOYMENT SCAM: Work from home and earn $5,000/week! No experience needed.",fraudulent
+"Your package delivery requires a $5 customs fee to be paid online.",suspicious
+"Your morning train is running 10 minutes late due to signal problems.",safe
+"INVESTMENT SCAM: Double your money in 30 days with our secret system!",fraudulent
+"Your evening plans look great! The weather will be perfect for dinner outside.",safe
+"Your subscription to Spotify has been paused due to payment failure.",suspicious
+"CHARITY SCAM: Help sick children by donating to our fake charity organization.",fraudulent
+"Your morning meeting has been moved to 10:30 AM in the main conference room.",safe
+"Your credit report shows a new inquiry from ABC Bank last week.",suspicious
+"PRIZE SCAM: You've won a new car! Just pay $1,000 in taxes to claim it.",fraudulent
+"Your evening workout class has 3 spots remaining. Reserve yours now.",safe
+"Your phone storage is almost full. Consider backing up photos to cloud.",safe
+"GRANDPARENT SCAM: Grandma, I'm in jail and need $2,000 for bail money.",fraudulent
+"Your morning coffee subscription will deliver fresh beans tomorrow.",safe
+"Your internet speed test shows 95 Mbps download and 12 Mbps upload.",safe
+"FAKE INVOICE: You owe $500 for computer services you never ordered.",fraudulent
+"Your evening movie tickets are confirmed. Theater 5, seats A12-A13.",safe
+"Your monthly budget summary shows you saved $200 more than last month.",safe
+"ADVANCE FEE SCAM: Help transfer $10 million and keep 10% as commission.",fraudulent
+"Your morning alarm didn't go off due to a power outage overnight.",safe
+"Your prescription refill is ready for pickup at the pharmacy drive-through.",safe
+"FAKE DEBT COLLECTOR: You owe $5,000 from 2015. Pay now or face legal action.",fraudulent
+"Your evening dinner reservation has been confirmed for 7:30 PM.",safe
+"Your monthly phone data usage is at 80% with 5 days remaining in cycle.",safe
+"FAKE CHARITY: Urgent! Donate now to help earthquake victims (fake disaster).",fraudulent
+"Your morning workout partner confirmed they'll meet you at the gym at 6 AM.",safe
+"Your credit card offers 2% cash back on all purchases this month.",safe
+"FAKE TECH SUPPORT: Microsoft detected viruses on your computer. Call now!",fraudulent
+"Your evening commute looks smooth with no major traffic delays expected.",safe
+"Your monthly streaming services total $47.96 across Netflix, Hulu, and Spotify.",safe
+"FAKE GOVERNMENT: IRS says you owe $3,000. Pay with gift cards to avoid arrest.",fraudulent
+"Your morning coffee shop loyalty card has earned you a free drink.",safe
+"Your home security camera detected a package delivery at 2:15 PM.",safe
+"FAKE BANK: Your account is overdrawn by $500. Click here to resolve immediately.",fraudulent
+"Your evening plans are set! Dinner at 7 PM followed by the 9:30 movie.",safe
+"Your monthly electricity usage decreased by 15% compared to last month.",safe
+"FAKE CHARITY: Hurricane relief fund needs donations (money goes to scammers).",fraudulent
+"Your morning train pass expires next week. Renew online for continued service.",safe
+"Your credit score improved by 12 points since last month's report.",safe
+"FAKE PRIZE: You've won an iPad! Just pay $50 shipping to receive it.",fraudulent
+"Your evening yoga class instructor changed to Sarah due to scheduling conflict.",safe
+"Your monthly car payment of $345 will be automatically debited tomorrow.",safe
+"FAKE EMERGENCY: Your grandson is in the hospital and needs $5,000 immediately.",fraudulent
+"Your morning weather looks perfect for your planned outdoor run.",safe
+"Your subscription to Amazon Prime will auto-renew next month for $139.",safe
+"FAKE INVESTMENT: Guaranteed 50% returns in cryptocurrency trading program!",fraudulent
+"Your evening dinner ingredients have been delivered and are at your door.",safe
+"Your monthly budget tracker shows you're $150 under budget this month.",safe
+"FAKE ROMANCE: I'm deployed overseas and need $2,000 to come visit you.",fraudulent
+"Your morning commute route has construction delays. Consider alternate path.",safe
+"Your credit card statement is available online with $1,247 in charges.",safe
+"FAKE TECH: Your iPhone has been hacked! Download our security app for $99.",fraudulent
+"Your evening concert starts at 8 PM. Doors open at 7 PM for general admission.",safe
+"Your monthly gym membership includes 2 free personal training sessions.",safe
+"FAKE GOVERNMENT: Social Security Administration needs to verify your SSN immediately.",fraudulent
+"Your morning coffee order is ready for pickup at the drive-through window.",safe
+"Your home insurance premium decreased by $50/month due to security system discount.",safe
+"FAKE CHARITY: Disabled veterans need your help (fake organization steals donations).",fraudulent
+"Your evening flight departure gate changed from B12 to C7. Allow extra time.",safe
+"Your monthly phone bill shows unusual international charges totaling $89.",suspicious
+"FAKE LOTTERY: European lottery winner! Pay €500 processing fee to claim €2 million.",fraudulent
+"Your morning meeting agenda includes budget review and project timeline updates.",safe
+"Your credit card fraud alert: $500 charge at electronics store in different state.",suspicious
+"FAKE TECH SUPPORT: Apple security team detected unauthorized access to your iPhone.",fraudulent
+"Your evening restaurant reservation includes a complimentary appetizer for your birthday.",safe
+"Your monthly investment portfolio summary shows 8% growth year-to-date.",safe
+"FAKE INHERITANCE: Distant relative left you $5 million. Pay legal fees to claim.",fraudulent
+"Your morning workout class has been upgraded to the premium studio at no charge.",safe
+"Your utility company offers 10% discount for enrolling in paperless billing.",safe
+"FAKE DEBT: You owe $2,000 on a credit card you never opened. Pay immediately.",fraudulent
+"Your evening movie showtime changed from 7:30 PM to 8:00 PM due to technical issues.",safe
+"Your monthly subscription box ships tomorrow with 5 new products to try.",safe
+"FAKE POLICE: Outstanding warrant for your arrest. Pay fine immediately to avoid jail.",fraudulent
+"Your morning dentist appointment includes routine cleaning and fluoride treatment.",safe
+"Your credit monitoring service detected a new account opened in your name.",suspicious
+"FAKE PRIZE: Congratulations! You won a vacation! Pay taxes and fees to claim trip.",fraudulent
+"Your evening cooking class focuses on Italian cuisine and wine pairing.",safe
+"Your monthly energy bill can be reduced by 20% with new efficient appliances.",safe
+"FAKE BANK: Suspicious activity on your account. Verify information to prevent closure.",fraudulent
+"Your morning flight has been upgraded to first class at no additional charge.",safe
+"Your prescription insurance covers 80% of your medication costs this month.",safe
+"FAKE CHARITY: Children's cancer research needs urgent donations (fake organization).",fraudulent
+"Your evening dinner party menu is finalized with appetizers, main course, and dessert.",safe
+"Your monthly car insurance includes roadside assistance and rental car coverage.",safe
+"FAKE GOVERNMENT: Census Bureau needs to verify your personal information immediately.",fraudulent
+"Your morning coffee subscription delivers premium beans from small-batch roasters.",safe
+"Your credit card offers 0% APR on balance transfers for the next 12 months.",safe
+"FAKE TECH: Your computer's warranty expired. Renew now for $299 or lose coverage.",fraudulent
+"Your evening theater performance includes a 15-minute intermission between acts.",safe
+"Your monthly budget analysis shows opportunities to save $300 on recurring expenses.",safe
+"FAKE ROMANCE: Military officer needs $3,000 to return home from deployment overseas.",fraudulent
+"Your morning workout routine burns approximately 450 calories in 45 minutes.",safe
+"Your home security system annual monitoring fee includes 24/7 professional monitoring.",safe
+"FAKE INVESTMENT: Cryptocurrency mining opportunity guarantees $1,000 daily profits!",fraudulent
+"Your evening cooking ingredients are organic and locally sourced from nearby farms.",safe
+"Your monthly streaming service bundle saves $15 compared to individual subscriptions.",safe
+"FAKE CHARITY: Disaster relief fund for recent flooding (scammers pocket donations).",fraudulent
+"Your morning commute podcast queue includes 3 new episodes from favorite shows.",safe
+"Your credit report shows consistent on-time payments improving your credit score.",safe
+"FAKE PRIZE: You're our lucky winner! Claim your $10,000 prize by paying processing fees.",fraudulent
+"Your evening dinner reservation includes wine pairing recommendations from the sommelier.",safe
+"Your monthly phone plan includes unlimited data and international calling to 50 countries.",safe
+"FAKE GOVERNMENT: Medicare benefits will be cancelled unless you verify information today.",fraudulent
+"Your morning yoga session includes meditation and breathing exercises for stress relief.",safe
+"Your utility bill shows 25% reduction in energy usage after installing LED bulbs.",safe
+"FAKE BANK: Account security breach detected. Update password and PIN immediately.",fraudulent
+"Your evening concert features opening act at 7 PM and main performance at 8:30 PM.",safe
+"Your monthly subscription includes free shipping and 30-day return policy.",safe
+"FAKE TECH SUPPORT: Windows license expired. Renew immediately or lose computer access.",fraudulent
+"Your morning coffee shop rewards program earned you a free pastry with purchase.",safe
+"Your credit card statement includes automatic payment scheduled for the due date.",safe
+"FAKE CHARITY: Animal rescue organization needs emergency funding (fake charity scam).",fraudulent
+"Your evening movie theater offers premium seating with reclining chairs and table service.",safe
+"Your monthly gym membership includes access to all classes and swimming pool.",safe
+"FAKE INHERITANCE: Nigerian prince needs help transferring millions. Keep 30% commission.",fraudulent
+"Your morning weather forecast shows perfect conditions for outdoor farmers market visit.",safe
+"Your home insurance claim for roof damage has been approved for full replacement cost.",safe
+"FAKE GOVERNMENT: IRS audit notice requires immediate payment of back taxes and penalties.",fraudulent
+"Your evening dinner cruise includes three-course meal and live entertainment on deck.",safe
+"Your monthly investment account shows steady growth with diversified portfolio allocation.",safe
+"FAKE ROMANCE: Lonely widow needs financial help to visit you after online relationship.",fraudulent
+"Your morning commute includes scenic route through downtown with minimal traffic delays.",safe
+"Your prescription medication refill includes 90-day supply with free home delivery.",safe
+"FAKE TECH: Virus scan detected 47 threats on your computer. Remove now for $79.99.",fraudulent
+"Your evening theater performance includes pre-show reception with cast and crew.",safe
+"Your monthly budget tracker shows you're on pace to meet all financial goals.",safe
+"FAKE PRIZE: Sweepstakes winner! You won a new car! Pay insurance and taxes to claim.",fraudulent
+"Your morning workout includes strength training and cardio for balanced fitness routine.",safe
+"Your credit monitoring shows no changes to your credit report in the past month.",safe
+"FAKE CHARITY: Homeless shelter needs urgent donations for winter supplies (fake organization).",fraudulent
+"Your evening cooking class includes hands-on instruction and take-home recipe cards.",safe
+"Your monthly phone bill includes family plan discount saving $40 per month.",safe
+"FAKE GOVERNMENT: Social Security benefits suspended. Call immediately to restore payments.",fraudulent
+"Your morning coffee delivery includes variety pack of single-origin beans from 4 countries.",safe
+"Your utility company offers rebates for energy-efficient appliance upgrades this month.",safe
+"FAKE BANK: Debit card compromised. Provide PIN and account number to secure funds.",fraudulent
+"Your evening dinner reservation includes chef's tasting menu with wine pairings.",safe
+"Your monthly subscription box includes 6 full-size beauty products and exclusive samples.",safe
+"FAKE TECH SUPPORT: Computer running slow due to malware. Pay $150 for remote cleaning.",fraudulent
+"Your morning dentist visit includes routine X-rays and comprehensive oral health exam.",safe
+"Your credit card offers double rewards points on dining and entertainment purchases.",safe
+"FAKE INHERITANCE: Lawyer needs $5,000 legal fees to release your $2 million inheritance.",fraudulent
+"Your evening movie includes reserved seating and complimentary popcorn upgrade.",safe
+"Your monthly energy usage report shows 30% savings compared to similar homes.",safe
+"FAKE CHARITY: Veterans assistance program needs donations (scammers exploit military support).",fraudulent
+"Your morning workout partner suggests trying new high-intensity interval training class.",safe
+"Your home security system includes smart doorbell with two-way audio communication.",safe
+"FAKE GOVERNMENT: Census worker needs to verify household information over the phone.",fraudulent
+"Your evening concert includes VIP package with backstage meet-and-greet opportunity.",safe
+"Your monthly investment portfolio includes automatic rebalancing and tax-loss harvesting.",safe
+"FAKE ROMANCE: Overseas contractor needs $4,000 to complete project and return home.",fraudulent
+"Your morning commute includes new express bus route reducing travel time by 15 minutes.",safe
+"Your prescription insurance covers generic alternatives saving $50 per month.",safe
+"FAKE TECH: iPhone storage full due to virus infection. Clean now for $49.99.",fraudulent
+"Your evening theater performance includes post-show discussion with director and actors.",safe
+"Your monthly budget includes emergency fund goal of 6 months living expenses.",safe
+"FAKE PRIZE: You won a luxury vacation! Pay resort fees and taxes to claim trip.",fraudulent
+"Your morning yoga class includes beginner modifications and advanced pose variations.",safe
+"Your credit score monitoring includes monthly updates and personalized improvement tips.",safe
+"FAKE CHARITY: Hurricane victims need immediate assistance (fake disaster relief scam).",fraudulent
+"Your evening cooking demonstration includes professional chef techniques and knife skills.",safe
+"Your monthly phone plan includes hotspot data and international roaming coverage.",safe
+"FAKE GOVERNMENT: Tax refund processing delayed. Pay verification fee to expedite payment.",fraudulent
+"Your morning coffee subscription includes educational materials about bean origins and processing.",safe
+"Your utility bill includes budget billing option for consistent monthly payments year-round.",safe
+"FAKE BANK: Online banking suspended due to security breach. Verify account immediately.",fraudulent
+"Your evening dinner includes farm-to-table ingredients and seasonal menu selections.",safe
+"Your monthly gym membership includes personal trainer consultation and fitness assessment.",safe
+"FAKE TECH SUPPORT: Microsoft security alert requires immediate action to prevent data loss.",fraudulent
+"Your morning workout includes outdoor boot camp class in the park weather permitting.",safe
+"Your credit card includes purchase protection and extended warranty on electronics.",safe
+"FAKE INHERITANCE: Estate attorney needs processing fees to release your family inheritance.",fraudulent
+"Your evening movie includes director's commentary and behind-the-scenes bonus features.",safe
+"Your monthly subscription includes exclusive member discounts and early access to sales.",safe
+"FAKE CHARITY: Children's hospital needs urgent funding for medical equipment (fake appeal).",fraudulent
+"Your morning commute includes carpool option reducing gas costs and environmental impact.",safe
+"Your home insurance includes coverage for personal belongings and temporary living expenses.",safe
+"FAKE GOVERNMENT: Medicare card expired. Provide Social Security number to renew immediately.",fraudulent
+"Your evening concert includes acoustic set and full band performance with encore.",safe
+"Your monthly investment includes dividend reinvestment and compound growth over time.",safe
+"FAKE ROMANCE: International model needs travel money to meet you after online courtship.",fraudulent
+"Your morning coffee shop includes loyalty program earning free drinks and food items.",safe
+"Your prescription includes generic option saving 75% compared to brand-name medication.",safe
+"FAKE TECH: Computer infected with ransomware. Pay $500 Bitcoin to unlock files.",fraudulent
+"Your evening theater includes dinner package with pre-show meal at adjacent restaurant.",safe
+"Your monthly budget includes automatic savings transfer building emergency fund consistently.",safe
+"FAKE PRIZE: Lottery commission needs tax payment before releasing your winnings.",fraudulent
+"Your morning workout includes swimming laps and water aerobics classes at community pool.",safe
+"Your credit monitoring includes identity theft protection and resolution services.",safe
+"FAKE CHARITY: Animal shelter needs emergency donations for sick animals (fake organization).",fraudulent
+"Your evening cooking class includes wine tasting and food pairing educational components.",safe
+"Your monthly phone bill includes unlimited texting and calling within North America.",safe
+"FAKE GOVERNMENT: IRS investigation requires immediate payment to avoid criminal charges.",fraudulent
+"Your morning coffee delivery includes sustainable packaging and carbon-neutral shipping.",safe
+"Your utility company includes renewable energy options and green power programs.",safe
+"FAKE BANK: ATM card blocked due to suspicious activity. Confirm PIN to reactivate.",fraudulent
+"Your evening dinner cruise includes panoramic city views and live jazz music.",safe
+"Your monthly subscription includes free returns and exchanges within 60 days.",safe
+"FAKE TECH SUPPORT: Apple ID compromised. Provide password to secure your account.",fraudulent
+"Your morning dentist appointment includes fluoride treatment and oral cancer screening.",safe
+"Your credit card includes travel insurance and rental car collision damage waiver.",safe
+"FAKE INHERITANCE: Probate court needs filing fees to process your inheritance claim.",fraudulent
+"Your evening movie includes premium format with enhanced sound and picture quality.",safe
+"Your monthly gym includes group fitness classes and personal training session discounts.",safe
+"FAKE CHARITY: Disaster relief organization needs funds for recent earthquake victims (scam).",fraudulent
+"Your morning workout includes strength training circuit and flexibility stretching routine.",safe
+"Your home security includes 24/7 monitoring and immediate emergency response coordination.",safe
+"FAKE GOVERNMENT: Social Security office needs verification to prevent benefit suspension.",fraudulent
+"Your evening concert includes general admission and VIP seating options available.",safe
+"Your monthly investment includes automatic contributions and tax-advantaged retirement savings.",safe
+"FAKE ROMANCE: Foreign diplomat needs help transferring funds to establish new life together.",fraudulent
+"Your morning commute includes bike-sharing program and dedicated cycling lanes downtown.",safe
+"Your prescription includes mail-order option with 90-day supply and free shipping.",safe
+"FAKE TECH: Smartphone warranty voided due to software issues. Renew coverage immediately.",fraudulent
+"Your evening theater includes matinee and evening performances with student discounts available.",safe
+"Your monthly budget includes debt reduction plan and credit score improvement strategy.",safe
+"FAKE PRIZE: Congratulations! You won cash prize! Pay processing fees to claim money.",fraudulent
+"Your morning yoga includes meditation session and mindfulness breathing exercises.",safe
+"Your credit report includes no negative items and consistent payment history.",safe
+"FAKE CHARITY: Red Cross needs urgent donations for disaster relief (impersonating legitimate charity).",fraudulent
+"Your evening cooking demonstration includes hands-on instruction and recipe collection.",safe
+"Your monthly phone plan includes family sharing and parental controls for children's devices.",safe
+"FAKE GOVERNMENT: Census Bureau conducting phone survey requiring personal information verification.",fraudulent
+"Your morning coffee includes fair-trade certification and direct farmer partnerships.",safe
+"Your utility bill includes energy efficiency tips and rebate programs for improvements.",safe
+"FAKE BANK: Credit card fraud detected. Provide card number and security code immediately.",fraudulent
+"Your evening dinner includes seasonal ingredients and locally-sourced organic produce.",safe
+"Your monthly subscription includes exclusive content and ad-free streaming experience.",safe
+"FAKE TECH SUPPORT: Computer security compromised. Install our protection software for $199.",fraudulent
+"Your morning workout includes personal trainer guidance and customized fitness plan.",safe
+"Your credit card includes cashback rewards and no annual fee for qualified applicants.",safe
+"FAKE INHERITANCE: International bank needs transfer fees to release your inheritance funds.",fraudulent
+"Your evening movie includes reserved seating and premium concession package options.",safe
+"Your monthly gym includes swimming pool access and aqua fitness classes.",safe
+"FAKE CHARITY: Children's cancer foundation needs donations (fake charity exploiting sympathy).",fraudulent
+"Your morning commute includes express train service and reduced travel time during rush hour.",safe
+"Your home insurance includes natural disaster coverage and personal property protection.",safe
+"FAKE GOVERNMENT: Medicare enrollment deadline approaching. Verify eligibility immediately.",fraudulent
+"Your evening concert includes opening acts and headliner performance with possible encore.",safe
+"Your monthly investment includes portfolio diversification and professional management services.",safe
+"FAKE ROMANCE: Military personnel needs emergency funds for medical treatment overseas.",fraudulent
+"Your morning coffee shop includes free WiFi and comfortable seating for remote work.",safe
+"Your prescription includes automatic refill service and text message reminders.",safe
+"FAKE TECH: iPad infected with malware. Download security app to prevent data theft.",fraudulent
+"Your evening theater includes pre-show lecture and post-performance audience discussion.",safe
+"Your monthly budget includes savings goals and spending category analysis.",safe
+"FAKE PRIZE: You're selected for cash giveaway! Provide bank details to deposit winnings.",fraudulent
+"Your morning yoga includes beginner-friendly poses and advanced variations for experienced practitioners.",safe
+"Your credit monitoring includes monthly score updates and personalized financial advice.",safe
+"FAKE CHARITY: Homeless veterans need winter clothing donations (fake organization soliciting funds).",fraudulent
+"Your evening cooking class includes knife skills workshop and sauce preparation techniques.",safe
+"Your monthly phone bill includes international calling plans and data roaming packages.",safe
+"FAKE GOVERNMENT: IRS requires immediate tax payment to prevent asset seizure.",fraudulent
+"Your morning coffee delivery includes subscription management and delivery schedule customization.",safe
+"Your utility company includes smart meter installation and real-time energy usage monitoring.",safe
+"FAKE BANK: Account verification required to prevent closure. Confirm login credentials.",fraudulent
+"Your evening dinner cruise includes multi-course meal and scenic harbor tour.",safe
+"Your monthly subscription includes member-only sales and exclusive product launches.",safe
+"FAKE TECH SUPPORT: Windows computer running slow. Pay for optimization service immediately.",fraudulent
+"Your morning dentist visit includes digital X-rays and comprehensive periodontal examination.",safe
+"Your credit card includes fraud protection and zero liability for unauthorized charges.",safe
+"FAKE INHERITANCE: Estate executor needs legal fees to distribute your family inheritance.",fraudulent
+"Your evening movie includes director's cut version with additional scenes and commentary.",safe
+"Your monthly gym includes personal training sessions and nutrition counseling services.",safe
+"FAKE CHARITY: Animal rescue needs emergency funding for abandoned pets (fake rescue organization).",fraudulent
+"Your morning workout includes cardio equipment and free weights with safety instruction.",safe
+"Your home security includes smart home integration and mobile app remote monitoring.",safe
+"FAKE GOVERNMENT: Social Security Administration investigating fraudulent activity on your account.",fraudulent
+"Your evening concert includes acoustic performance and full electric set with light show.",safe
+"Your monthly investment includes automatic rebalancing and tax-efficient fund selection.",safe
+"FAKE ROMANCE: International business owner needs investment partner for lucrative opportunity.",fraudulent
+"Your morning commute includes public transportation discounts and monthly pass savings.",safe
+"Your prescription includes generic alternatives and manufacturer coupon programs.",safe
+"FAKE TECH: Computer virus detected. Install antivirus software to prevent system damage.",fraudulent
+"Your evening theater includes dinner theater package with three-course meal included.",safe
+"Your monthly budget includes retirement planning and long-term financial goal setting.",safe
+"FAKE PRIZE: Sweepstakes winner notification! Pay taxes and fees to claim your prize.",fraudulent
+"Your morning yoga includes meditation instruction and stress reduction breathing techniques.",safe
+"Your credit report includes identity monitoring and fraud alert services.",safe
+"FAKE CHARITY: Hurricane relief fund collecting donations for storm victims (fake disaster charity).",fraudulent
+"Your evening cooking demonstration includes professional techniques and equipment recommendations.",safe
+"Your monthly phone plan includes unlimited data and premium streaming service subscriptions.",safe
+"FAKE GOVERNMENT: Census worker needs to update household information over phone.",fraudulent
+"Your morning coffee includes single-origin beans and detailed tasting notes from roaster.",safe
+"Your utility bill includes budget billing and automatic payment options for convenience.",safe
+"FAKE BANK: Online banking security update requires immediate password and PIN verification.",fraudulent
+"Your evening dinner includes chef's special menu and wine pairing recommendations.",safe
+"Your monthly subscription includes free shipping and hassle-free return policy.",safe

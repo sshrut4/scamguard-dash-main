@@ -1,0 +1,42 @@
+# Multi-modal AI/ML Fraud Detection System Requirements
+# Core ML libraries
+scikit-learn>=1.3.0
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Text processing
+nltk>=3.8
+textblob>=0.17.1
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+pyaudio>=0.2.11
+speechrecognition>=3.10.0
+pydub>=0.25.1
+
+# Video processing
+opencv-python>=4.8.0
+dlib>=19.24.0
+
+# Deep learning (optional for advanced models)
+torch>=2.0.0
+transformers>=4.30.0
+
+# Audio analysis
+pyAudioAnalysis>=0.3.14
+resemblyzer>=0.1.1
+
+# Utilities
+tqdm>=4.65.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+pillow>=10.0.0
+
+# FastAPI integration (if not already installed)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
+
+# File handling
+python-magic>=0.4.27

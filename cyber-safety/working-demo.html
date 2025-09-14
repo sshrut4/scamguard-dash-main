@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSafe - Cyber Safety Awareness</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9fafb;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Navigation */
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #4b5563;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 6px;
+            transition: all 0.3s;
+        }
+        
+        .nav-links a:hover, .nav-links a.active {
+            background: #dbeafe;
+            color: #2563eb;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .stat-card {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #2563eb;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #1f2937;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.25rem;
+            color: #6b7280;
+            margin-bottom: 60px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Tips Grid */
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .tip-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+        
+        .tip-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .tip-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .tip-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+        
+        .tip-icon.high { background: #fee2e2; color: #dc2626; }
+        .tip-icon.medium { background: #fef3c7; color: #d97706; }
+        .tip-icon.low { background: #d1fae5; color: #059669; }
+        
+        .tip-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .tip-priority {
+            font-size: 0.75rem;
+            padding: 4px 8px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        
+        .priority-high { background: #fee2e2; color: #dc2626; }
+        .priority-medium { background: #fef3c7; color: #d97706; }
+        .priority-low { background: #d1fae5; color: #059669; }
+        
+        .tip-description {
+            color: #4b5563;
+            line-height: 1.6;
+        }
+        
+        /* Laws Section */
+        .laws-section {
+            background: white;
+        }
+        
+        .law-card {
+            background: #f9fafb;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        
+        .law-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .country-flag {
+            font-size: 3rem;
+        }
+        
+        .law-info h3 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1f2937;
+        }
+        
+        .law-section {
+            color: #7c3aed;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .law-country {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+        
+        .law-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .law-description h4 {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #1f2937;
+        }
+        
+        .punishment-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .punishment-item {
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .fine { background: #fee2e2; color: #dc2626; }
+        .prison { background: #fed7aa; color: #ea580c; }
+        
+        .punishment-label {
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .punishment-value {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        
+        /* Quiz Section */
+        .quiz-section {
+            background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+            color: white;
+        }
+        
+        .quiz-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        
+        .feature-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        
+        .feature-content h4 {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .feature-content p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h3 {
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .footer-section p {
+            color: #d1d5db;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        
+        .emergency-contact {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .contact-number {
+            color: #60a5fa;
+            font-weight: 500;
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid #374151;
+            padding-top: 20px;
+            text-align: center;
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .tips-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .law-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .punishment-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    🛡️ CyberSafe
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#tips">Safety Tips</a></li>
+                    <li><a href="#laws">Cyber Laws</a></li>
+                    <li><a href="#quiz">Quiz</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Stay Safe in the Digital World</h1>
+            <p>Empower yourself with knowledge and tools to protect against cyber threats. Learn, practice, and stay ahead of scammers with our comprehensive cybersecurity education platform.</p>
+            
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Safety Tips</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">5+</span>
+                    <span class="stat-label">Countries</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Quiz Questions</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Active Alerts</span>
+                </div>
+            </div>
+            
+            <a href="#tips" class="btn">Get Started →</a>
+        </div>
+    </section>
+
+    <!-- Safety Tips Section -->
+    <section id="tips" class="section">
+        <div class="container">
+            <h2 class="section-title">Essential Cyber Safety Tips</h2>
+            <p class="section-subtitle">Protect yourself from online threats with these expert recommendations</p>
+            
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <div class="tip-icon high">🛡️</div>
+                        <div>
+                            <div class="tip-title">Never Share OTP</div>
+                            <span class="tip-priority priority-high">High Priority</span>
+                        </div>
+                    </div>
+                    <p class="tip-description">Banks will never ask for OTP over phone or email. Never share your OTP with anyone, even if they claim to be from your bank.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <div class="tip-icon high">🔗</div>
+                        <div>
+                            <div class="tip-title">Verify URLs Before Clicking</div>
+                            <span class="tip-priority priority-high">High Priority</span>
+                        </div>
+                    </div>
+                    <p class="tip-description">Always hover over links to check the actual URL before clicking. Look for suspicious domains and misspellings.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <div class="tip-icon high">🔒</div>
+                        <div>
+                            <div class="tip-title">Use Strong Passwords</div>
+                            <span class="tip-priority priority-high">High Priority</span>
+                        </div>
+                    </div>
+                    <p class="tip-description">Create unique, strong passwords for each account and enable two-factor authentication wherever possible.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <div class="tip-icon high">📞</div>
+                        <div>
+                            <div class="tip-title">Verify Caller Identity</div>
+                            <span class="tip-priority priority-high">High Priority</span>
+                        </div>
+                    </div>
+                    <p class="tip-description">If someone claims to be from your bank or government, hang up and call the official number to verify their identity.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <div class="tip-icon medium">📹</div>
+                        <div>
+                            <div class="tip-title">Beware of Deepfakes</div>
+                            <span class="tip-priority priority-medium">Medium Priority</span>
+                        </div>
+                    </div>
+                    <p class="tip-description">Be skeptical of video calls from unknown numbers. Verify identity through multiple channels when in doubt.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-header">
+                        <div class="tip-icon medium">📶</div>
+                        <div>
+                            <div class="tip-title">Public WiFi Safety</div>
+                            <span class="tip-priority priority-medium">Medium Priority</span>
+                        </div>
+                    </div>
+                    <p class="tip-description">Avoid sensitive activities on public WiFi. Use VPN for secure connections when necessary.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cyber Laws Section -->
+    <section id="laws" class="section laws-section">
+        <div class="container">
+            <h2 class="section-title">Cyber Crime Laws & Punishments</h2>
+            <p class="section-subtitle">Understanding legal consequences across different countries</p>
+            
+            <div class="law-card">
+                <div class="law-header">
+                    <div class="country-flag">🇮🇳</div>
+                    <div class="law-info">
+                        <h3>Information Technology Act, 2000</h3>
+                        <div class="law-section">Section 66D</div>
+                        <div class="law-country">India</div>
+                    </div>
+                </div>
+                <div class="law-content">
+                    <div class="law-description">
+                        <h4>Description</h4>
+                        <p>Punishment for cheating by personation by using computer resource. This covers identity theft and impersonation for fraudulent purposes.</p>
+                    </div>
+                    <div>
+                        <h4>Punishment</h4>
+                        <div class="punishment-grid">
+                            <div class="punishment-item fine">
+                                <div class="punishment-label">Maximum Fine</div>
+                                <div class="punishment-value">₹1,00,000</div>
+                            </div>
+                            <div class="punishment-item prison">
+                                <div class="punishment-label">Maximum Prison</div>
+                                <div class="punishment-value">3 years</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="law-card">
+                <div class="law-header">
+                    <div class="country-flag">🇺🇸</div>
+                    <div class="law-info">
+                        <h3>Wire Fraud Act</h3>
+                        <div class="law-section">18 U.S.C. § 1343</div>
+                        <div class="law-country">United States</div>
+                    </div>
+                </div>
+                <div class="law-content">
+                    <div class="law-description">
+                        <h4>Description</h4>
+                        <p>Covers fraud by wire, radio, or television communications. This includes internet-based fraud and electronic communications fraud.</p>
+                    </div>
+                    <div>
+                        <h4>Punishment</h4>
+                        <div class="punishment-grid">
+                            <div class="punishment-item fine">
+                                <div class="punishment-label">Maximum Fine</div>
+                                <div class="punishment-value">$250,000</div>
+                            </div>
+                            <div class="punishment-item prison">
+                                <div class="punishment-label">Maximum Prison</div>
+                                <div class="punishment-value">20 years</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px;">
+                <h3 style="margin-bottom: 40px; color: #1f2937;">Report Cybercrime</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">🇮🇳</div>
+                        <h4 style="margin-bottom: 10px;">India</h4>
+                        <p style="color: #6b7280; margin-bottom: 20px;">National Cyber Crime Reporting Portal</p>
+                        <a href="https://cybercrime.gov.in" target="_blank" class="btn">Report Online →</a>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">🇺🇸</div>
+                        <h4 style="margin-bottom: 10px;">USA</h4>
+                        <p style="color: #6b7280; margin-bottom: 20px;">FBI Internet Crime Complaint Center</p>
+                        <a href="https://ic3.gov" target="_blank" class="btn">Report Online →</a>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 15px;">🇬🇧</div>
+                        <h4 style="margin-bottom: 10px;">UK</h4>
+                        <p style="color: #6b7280; margin-bottom: 20px;">Action Fraud</p>
+                        <a href="https://actionfraud.police.uk" target="_blank" class="btn">Report Online →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section quiz-section">
+        <div class="container">
+            <div style="text-align: center;">
+                <div style="font-size: 4rem; margin-bottom: 20px;">🧠</div>
+                <h2 class="section-title" style="color: white;">Test Your Cyber Safety Knowledge</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Take our interactive quiz to assess your cybersecurity awareness</p>
+                
+                <div class="quiz-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">🎯</div>
+                        <div class="feature-content">
+                            <h4>10 Questions</h4>
+                            <p>Multiple choice covering various cybersecurity topics</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">⏱️</div>
+                        <div class="feature-content">
+                            <h4>5 Minutes</h4>
+                            <p>Timed assessment for focused learning</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🏆</div>
+                        <div class="feature-content">
+                            <h4>Earn Badges</h4>
+                            <p>Get certified based on your performance</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✅</div>
+                        <div class="feature-content">
+                            <h4>Learn & Improve</h4>
+                            <p>Detailed explanations for each question</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button onclick="startQuizDemo()" class="btn">Start Quiz Demo →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo" style="color: white; margin-bottom: 20px;">
+                        🛡️ CyberSafe
+                    </div>
+                    <p>Empowering users with knowledge and tools to stay safe in the digital world. Education is the best defense against cyber threats.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Emergency Contacts</h3>
+                    <div class="emergency-contact">
+                        📞 <span>Cyber Crime Helpline (India):</span> <span class="contact-number">1930</span>
+                    </div>
+                    <div class="emergency-contact">
+                        📞 <span>National Cyber Security Hotline:</span> <span class="contact-number">155260</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Backend API</h3>
+                    <p>Full API running on: <span class="contact-number">http://localhost:8001</span></p>
+                    <p>Complete React app available in cyber-safety/frontend/</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 CyberSafe. Built to protect and educate. Stay Safe Online! 🌐</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active navigation highlighting
+        window.addEventListener('scroll', function() {
+            const sections = ['home', 'tips', 'laws', 'quiz'];
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            sections.forEach(section => {
+                const element = document.getElementById(section);
+                if (element) {
+                    const rect = element.getBoundingClientRect();
+                    if (rect.top <= 100 && rect.bottom >= 100) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                        });
+                        const activeLink = document.querySelector(`.nav-links a[href="#${section}"]`);
+                        if (activeLink) {
+                            activeLink.classList.add('active');
+                        }
+                    }
+                }
+            });
+        });
+
+        // Quiz demo function
+        function startQuizDemo() {
+            alert(`🎯 CYBER SAFETY QUIZ DEMO
+
+Sample Question:
+What should you do if you receive a call asking for your bank OTP?
+
+A) Share the OTP immediately
+B) Ask for their employee ID first  
+C) Hang up and call your bank directly ✓
+D) Share only the first 3 digits
+
+✅ Correct Answer: C
+
+💡 Explanation: Banks never ask for OTP over phone. Always hang up and call the official bank number to verify.
+
+🏆 Badge System:
+• 90%+ = Cyber Security Expert
+• 75-89% = Cyber Smart  
+• 60-74% = Cyber Aware
+• 40-59% = Needs Practice
+• <40% = Cyber Beginner
+
+To access the full interactive quiz with real-time scoring and badges, run the complete React application with Node.js!`);
+        }
+
+        // Console welcome message
+        console.log('🛡️ CyberSafe Demo Loaded Successfully!');
+        console.log('📡 Backend API: http://localhost:8001');
+        console.log('📚 Full React app: cyber-safety/frontend/');
+        console.log('🎯 This demo shows the complete cyber safety awareness module');
+    </script>
+</body>
+</html>

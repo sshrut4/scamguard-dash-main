@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Download Test</title>
+</head>
+<body>
+    <h1>Report Download Test</h1>
+    <button onclick="downloadPDF()">Download PDF</button>
+    <button onclick="downloadWord()">Download Word</button>
+    <div id="log"></div>
+
+    <script>
+        function log(message) {
+            document.getElementById('log').innerHTML += '<p>' + message + '</p>';
+            console.log(message);
+        }
+
+        async function downloadPDF() {
+            const data = {
+                case_id: 'TEST123',
+                analysis_results: [{
+                    analysis_type: 'text',
+                    result: {
+                        prediction: 'fraudulent',
+                        confidence: 0.95,
+                        risk_level: 'high'
+                    },
+                    input_data: 'test message',
+                    timestamp: '2025-09-14T10:15:00Z'
+                }],
+                user_info: { generated_by: 'test' },
+                additional_notes: 'test report'
+            };
+
+            log('Making PDF request...');
+            
+            try {
+                const response = await fetch('http://localhost:8000/reports/generate/pdf', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                log(`Response status: ${response.status}`);
+                log(`Content-Type: ${response.headers.get('content-type')}`);
+                log(`Content-Length: ${response.headers.get('content-length')}`);
+
+                if (response.headers.get('content-type').includes('application/json')) {
+                    const json = await response.json();
+                    log(`ERROR - JSON response: ${JSON.stringify(json)}`);
+                } else {
+                    const blob = await response.blob();
+                    log(`SUCCESS - Blob size: ${blob.size} bytes`);
+                    
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'test_report.pdf';
+                    a.click();
+                    URL.revokeObjectURL(url);
+                }
+            } catch (error) {
+                log(`Error: ${error.message}`);
+            }
+        }
+
+        async function downloadWord() {
+            const data = {
+                case_id: 'TEST123',
+                analysis_results: [{
+                    analysis_type: 'text',
+                    result: {
+                        prediction: 'fraudulent',
+                        confidence: 0.95,
+                        risk_level: 'high'
+                    },
+                    input_data: 'test message',
+                    timestamp: '2025-09-14T10:15:00Z'
+                }],
+                user_info: { generated_by: 'test' },
+                additional_notes: 'test report'
+            };
+
+            log('Making Word request...');
+            
+            try {
+                const response = await fetch('http://localhost:8000/reports/generate/word', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                log(`Response status: ${response.status}`);
+                log(`Content-Type: ${response.headers.get('content-type')}`);
+
+                if (response.headers.get('content-type').includes('application/json')) {
+                    const json = await response.json();
+                    log(`ERROR - JSON response: ${JSON.stringify(json)}`);
+                } else {
+                    const blob = await response.blob();
+                    log(`SUCCESS - Blob size: ${blob.size} bytes`);
+                    
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'test_report.docx';
+                    a.click();
+                    URL.revokeObjectURL(url);
+                }
+            } catch (error) {
+                log(`Error: ${error.message}`);
+            }
+        }
+    </script>
+</body>
+</html>

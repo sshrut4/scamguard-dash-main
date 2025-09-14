@@ -1,0 +1,7 @@
+Text Fraud Detection Model
+========================
+Model: Logistic Regression
+Vectorizer: TF-IDF
+Features: 621
+Classes: fraudulent, safe, suspicious
+Training completed successfully

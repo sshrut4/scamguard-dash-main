@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSafe - Cyber Safety Awareness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex items-center space-x-2">
+                        <i data-lucide="shield" class="h-8 w-8 text-blue-600"></i>
+                        <span class="text-xl font-bold text-gray-900">CyberSafe</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-blue-600 bg-blue-50 px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                    <a href="#tips" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Safety Tips</a>
+                    <a href="#awareness" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Awareness</a>
+                    <a href="#laws" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Cyber Laws</a>
+                    <a href="#quiz" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Quiz</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <div class="flex justify-center mb-6">
+                    <div class="p-4 bg-white/20 rounded-full">
+                        <i data-lucide="shield" class="h-16 w-16"></i>
+                    </div>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    Stay Safe in the Digital World
+                </h1>
+                <p class="text-xl mb-8 max-w-3xl mx-auto opacity-90">
+                    Empower yourself with knowledge and tools to protect against cyber threats. 
+                    Learn, practice, and stay ahead of scammers with our comprehensive cybersecurity education platform.
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto mb-8">
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <div class="text-2xl font-bold">15+</div>
+                        <div class="text-sm opacity-90">Safety Tips</div>
+                    </div>
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <div class="text-2xl font-bold">5+</div>
+                        <div class="text-sm opacity-90">Countries</div>
+                    </div>
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <div class="text-2xl font-bold">20+</div>
+                        <div class="text-sm opacity-90">Quiz Questions</div>
+                    </div>
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <div class="text-2xl font-bold">3</div>
+                        <div class="text-sm opacity-90">Active Alerts</div>
+                    </div>
+                </div>
+                <button onclick="scrollToSection('tips')" class="inline-flex items-center px-8 py-4 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors shadow-lg">
+                    Get Started
+                    <i data-lucide="arrow-right" class="ml-2 h-5 w-5"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Tips Section -->
+    <section id="tips" class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Essential Cyber Safety Tips</h2>
+                <p class="text-lg text-gray-600">Protect yourself from online threats with these expert recommendations</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Tip 1 -->
+                <div class="bg-white rounded-lg shadow-md card-hover p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-red-100 rounded-lg mr-3">
+                            <i data-lucide="shield-check" class="h-6 w-6 text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold">Never Share OTP</h3>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">High Priority</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">Banks will never ask for OTP over phone or email. Never share your OTP with anyone.</p>
+                </div>
+
+                <!-- Tip 2 -->
+                <div class="bg-white rounded-lg shadow-md card-hover p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-blue-100 rounded-lg mr-3">
+                            <i data-lucide="link" class="h-6 w-6 text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold">Verify URLs</h3>
+                            <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">Medium Priority</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">Always hover over links to check the actual URL before clicking. Look for suspicious domains.</p>
+                </div>
+
+                <!-- Tip 3 -->
+                <div class="bg-white rounded-lg shadow-md card-hover p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-green-100 rounded-lg mr-3">
+                            <i data-lucide="lock" class="h-6 w-6 text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold">Strong Passwords</h3>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">High Priority</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">Use unique, strong passwords for each account and enable two-factor authentication.</p>
+                </div>
+
+                <!-- Tip 4 -->
+                <div class="bg-white rounded-lg shadow-md card-hover p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-purple-100 rounded-lg mr-3">
+                            <i data-lucide="phone-off" class="h-6 w-6 text-purple-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold">Verify Callers</h3>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">High Priority</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">If someone claims to be from your bank, hang up and call the official number to verify.</p>
+                </div>
+
+                <!-- Tip 5 -->
+                <div class="bg-white rounded-lg shadow-md card-hover p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-orange-100 rounded-lg mr-3">
+                            <i data-lucide="video-off" class="h-6 w-6 text-orange-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold">Deepfake Awareness</h3>
+                            <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">Medium Priority</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">Be skeptical of video calls. Verify identity through multiple channels when in doubt.</p>
+                </div>
+
+                <!-- Tip 6 -->
+                <div class="bg-white rounded-lg shadow-md card-hover p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="p-2 bg-indigo-100 rounded-lg mr-3">
+                            <i data-lucide="wifi" class="h-6 w-6 text-indigo-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold">Public WiFi Safety</h3>
+                            <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">Medium Priority</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">Avoid sensitive activities on public WiFi. Use VPN for secure connections.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cyber Laws Section -->
+    <section id="laws" class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Cyber Crime Laws & Punishments</h2>
+                <p class="text-lg text-gray-600">Understanding legal consequences across different countries</p>
+            </div>
+            
+            <div class="grid gap-6">
+                <!-- India Law -->
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-4xl">🇮🇳</div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900">Information Technology Act, 2000</h3>
+                                <p class="text-lg text-purple-600 font-semibold">Section 66D</p>
+                                <p class="text-sm text-gray-500">India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-3">Description</h4>
+                            <p class="text-gray-700">Punishment for cheating by personation by using computer resource</p>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-3">Punishment</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-red-50 rounded-lg p-3">
+                                    <div class="text-sm font-medium text-red-800">Maximum Fine</div>
+                                    <div class="text-lg font-bold text-red-900">₹1,00,000</div>
+                                </div>
+                                <div class="bg-orange-50 rounded-lg p-3">
+                                    <div class="text-sm font-medium text-orange-800">Maximum Prison</div>
+                                    <div class="text-lg font-bold text-orange-900">3 years</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- USA Law -->
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-4xl">🇺🇸</div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900">Wire Fraud Act</h3>
+                                <p class="text-lg text-purple-600 font-semibold">18 U.S.C. § 1343</p>
+                                <p class="text-sm text-gray-500">USA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-3">Description</h4>
+                            <p class="text-gray-700">Fraud by wire, radio, or television</p>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-3">Punishment</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-red-50 rounded-lg p-3">
+                                    <div class="text-sm font-medium text-red-800">Maximum Fine</div>
+                                    <div class="text-lg font-bold text-red-900">$250,000</div>
+                                </div>
+                                <div class="bg-orange-50 rounded-lg p-3">
+                                    <div class="text-sm font-medium text-orange-800">Maximum Prison</div>
+                                    <div class="text-lg font-bold text-orange-900">20 years</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Contacts -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold text-center text-gray-900 mb-8">Report Cybercrime</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🇮🇳</div>
+                        <h4 class="text-xl font-semibold mb-2">India</h4>
+                        <p class="text-gray-600 mb-4">National Cyber Crime Reporting Portal</p>
+                        <a href="https://cybercrime.gov.in" target="_blank" class="inline-flex items-center px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors">
+                            <i data-lucide="external-link" class="mr-2 h-4 w-4"></i>
+                            Report Online
+                        </a>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🇺🇸</div>
+                        <h4 class="text-xl font-semibold mb-2">USA</h4>
+                        <p class="text-gray-600 mb-4">FBI Internet Crime Complaint Center</p>
+                        <a href="https://ic3.gov" target="_blank" class="inline-flex items-center px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors">
+                            <i data-lucide="external-link" class="mr-2 h-4 w-4"></i>
+                            Report Online
+                        </a>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🇬🇧</div>
+                        <h4 class="text-xl font-semibold mb-2">UK</h4>
+                        <p class="text-gray-600 mb-4">Action Fraud</p>
+                        <a href="https://actionfraud.police.uk" target="_blank" class="inline-flex items-center px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors">
+                            <i data-lucide="external-link" class="mr-2 h-4 w-4"></i>
+                            Report Online
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="bg-gradient-to-r from-green-500 to-blue-600 text-white py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center mb-6">
+                <div class="p-4 bg-white/20 rounded-full">
+                    <i data-lucide="brain" class="h-16 w-16"></i>
+                </div>
+            </div>
+            <h2 class="text-4xl font-bold mb-4">Test Your Cyber Safety Knowledge</h2>
+            <p class="text-xl mb-8 opacity-90">Take our interactive quiz to assess your cybersecurity awareness</p>
+            
+            <div class="bg-white/20 rounded-xl p-8 mb-8">
+                <h3 class="text-2xl font-semibold mb-6">Quiz Features</h3>
+                <div class="grid md:grid-cols-2 gap-6 text-left">
+                    <div class="flex items-start space-x-3">
+                        <i data-lucide="target" class="h-5 w-5 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold">10 Questions</h4>
+                            <p class="text-sm opacity-90">Multiple choice covering various topics</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i data-lucide="clock" class="h-5 w-5 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold">5 Minutes</h4>
+                            <p class="text-sm opacity-90">Timed assessment</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i data-lucide="award" class="h-5 w-5 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold">Earn Badges</h4>
+                            <p class="text-sm opacity-90">Get certified based on performance</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i data-lucide="check-circle" class="h-5 w-5 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold">Learn & Improve</h4>
+                            <p class="text-sm opacity-90">Detailed explanations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button onclick="startQuizDemo()" class="inline-flex items-center px-8 py-4 bg-white text-green-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors shadow-lg">
+                <i data-lucide="play" class="mr-2 h-5 w-5"></i>
+                Start Quiz Demo
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <i data-lucide="shield" class="h-8 w-8 text-blue-400"></i>
+                        <span class="text-xl font-bold">CyberSafe</span>
+                    </div>
+                    <p class="text-gray-300 text-sm">
+                        Empowering users with knowledge and tools to stay safe in the digital world.
+                    </p>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-lg font-semibold">Emergency Contacts</h3>
+                    <div class="space-y-2">
+                        <div class="flex items-center space-x-2 text-sm">
+                            <i data-lucide="phone" class="h-4 w-4 text-red-400"></i>
+                            <span class="text-gray-300">Cyber Crime Helpline (India): </span>
+                            <span class="text-blue-400 font-medium">1930</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-lg font-semibold">Stay Connected</h3>
+                    <p class="text-gray-300 text-sm">
+                        Backend API running on: <span class="text-blue-400">http://localhost:8001</span>
+                    </p>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center">
+                <p class="text-sm text-gray-400">© 2024 CyberSafe. Built to protect and educate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Smooth scrolling
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        // Quiz demo
+        function startQuizDemo() {
+            alert('🎯 Quiz Demo\n\nSample Question: What should you do if you receive a call asking for your bank OTP?\n\nA) Share the OTP immediately\nB) Ask for their employee ID first  \nC) Hang up and call your bank directly ✓\nD) Share only the first 3 digits\n\nCorrect Answer: C\nExplanation: Banks never ask for OTP over phone. Always hang up and call the official bank number to verify.\n\nTo access the full interactive quiz with scoring and badges, run the complete React application!');
+        }
+
+        // Navigation highlighting
+        window.addEventListener('scroll', function() {
+            const sections = ['home', 'tips', 'laws', 'quiz'];
+            const navLinks = document.querySelectorAll('nav a');
+            
+            sections.forEach(section => {
+                const element = document.getElementById(section);
+                if (element) {
+                    const rect = element.getBoundingClientRect();
+                    if (rect.top <= 100 && rect.bottom >= 100) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('text-blue-600', 'bg-blue-50');
+                            link.classList.add('text-gray-700');
+                        });
+                        const activeLink = document.querySelector(`nav a[href="#${section}"]`);
+                        if (activeLink) {
+                            activeLink.classList.remove('text-gray-700');
+                            activeLink.classList.add('text-blue-600', 'bg-blue-50');
+                        }
+                    }
+                }
+            });
+        });
+
+        // Add click handlers for navigation
+        document.querySelectorAll('nav a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                scrollToSection(targetId);
+            });
+        });
+
+        console.log('🛡️ CyberSafe Demo Loaded');
+        console.log('📡 Backend API: http://localhost:8001');
+        console.log('📚 Full React app available in cyber-safety/frontend/');
+    </script>
+</body>
+</html>

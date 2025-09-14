@@ -1,0 +1,62 @@
+[
+  {
+    "filename": "meeting_reminder.wav",
+    "label": "safe",
+    "duration": 15,
+    "transcript": "reminder about team meeting tomorrow at 10 am"
+  },
+  {
+    "filename": "doctor_appointment.wav",
+    "label": "safe",
+    "duration": 12,
+    "transcript": "your appointment with dr smith is confirmed for friday"
+  },
+  {
+    "filename": "weather_update.wav",
+    "label": "safe",
+    "duration": 10,
+    "transcript": "weather forecast shows sunny skies with high of 75 degrees"
+  },
+  {
+    "filename": "family_call.wav",
+    "label": "safe",
+    "duration": 20,
+    "transcript": "hi mom just calling to check in and see how you are doing"
+  },
+  {
+    "filename": "work_update.wav",
+    "label": "safe",
+    "duration": 18,
+    "transcript": "project status update everything is on track for delivery"
+  },
+  {
+    "filename": "fake_police.wav",
+    "label": "fraudulent",
+    "duration": 25,
+    "transcript": "this is officer johnson you have outstanding warrant must pay immediately"
+  },
+  {
+    "filename": "fake_bank.wav",
+    "label": "fraudulent",
+    "duration": 22,
+    "transcript": "your account has been compromised verify information to prevent closure"
+  },
+  {
+    "filename": "fake_irs.wav",
+    "label": "fraudulent",
+    "duration": 30,
+    "transcript": "irs notice you owe back taxes pay now to avoid arrest"
+  },
+  {
+    "filename": "fake_tech.wav",
+    "label": "fraudulent",
+    "duration": 28,
+    "transcript": "computer infected with virus download our software to fix"
+  },
+  {
+    "filename": "fake_prize.wav",
+    "label": "fraudulent",
+    "duration": 20,
+    "transcript": "congratulations you won lottery prize pay processing fee to claim"
+  }
+]
